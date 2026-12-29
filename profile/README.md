@@ -1,49 +1,33 @@
+<a href="https://roots.io/"><img src="https://raw.githubusercontent.com/roots/.github/HEAD/profile/assets/banner.png" alt="Roots: Modern WordPress Development Tools" width="100%"></a>
+
 <p align="center">
-  <a href="https://roots.io/">
-    <img alt="Roots" src="https://cdn.roots.io/app/uploads/logo-roots.svg" height="55">
-  </a>
+  <a href="https://roots.io/getting-started/">Getting Started</a> &nbsp;·&nbsp;
+  <a href="https://roots.io/docs/">Docs</a> &nbsp;·&nbsp;
+  <a href="https://roots.io/blog/">Blog</a> &nbsp;·&nbsp;
+  <a href="https://discourse.roots.io/">Discourse</a> &nbsp;·&nbsp;
+  <a href="https://roots.io/discord/">Discord</a>
 </p>
-<p align="center">Making WordPress development better since 2011</p>
 
+## Projects
 
-<p align="center"><a href="https://github.com/sponsors/roots"><img src="https://img.shields.io/badge/sponsor%20roots-525ddc?logo=github&style=flat-square&logoColor=ffffff&message=" alt="Sponsor Roots"></a></p>
+<p align="center">
+  <a href="https://roots.io/radicle/"><img src="https://raw.githubusercontent.com/roots/.github/HEAD/profile/assets/radicle.png" width="278" alt="Radicle: Build WordPress sites with Laravel and the full Roots stack"></a>
+  <a href="https://roots.io/acorn/"><img src="https://raw.githubusercontent.com/roots/.github/HEAD/profile/assets/acorn.png" width="278" alt="Acorn: Use Blade, Eloquent, and Laravel routing in WordPress"></a>
+  <a href="https://roots.io/bedrock/"><img src="https://raw.githubusercontent.com/roots/.github/HEAD/profile/assets/bedrock.png" width="278" alt="Bedrock: Manage WordPress with Composer and per-environment config"></a>
+  <a href="https://roots.io/sage/"><img src="https://raw.githubusercontent.com/roots/.github/HEAD/profile/assets/sage.png" width="278" alt="Sage: Build WordPress themes with Blade, Tailwind CSS, and Vite"></a>
+  <a href="https://roots.io/trellis/"><img src="https://raw.githubusercontent.com/roots/.github/HEAD/profile/assets/trellis.png" width="278" alt="Trellis: Automate WordPress server setup and zero-downtime deploys"></a>
+  <a href="https://wp-packages.org/"><img src="https://raw.githubusercontent.com/roots/.github/HEAD/profile/assets/wp-packages.png" width="278" alt="WP Packages: Install WordPress plugins and themes with Composer"></a>
+</p>
 
-<div align="center">
-<table>
-  <tr>
-    <td><a href="https://roots.io/acorn/"><img src="https://cdn.roots.io/app/uploads/logo-acorn.svg" height="35" alt="Acorn"></a></td>
-    <td>WordPress &amp; Laravel integration</td>
-  </tr>
-  <tr>
-    <td><a href="https://roots.io/bedrock/"><img src="https://cdn.roots.io/app/uploads/logo-bedrock.svg" height="35" alt="Bedrock"></a></td>
-    <td>WordPress boilerplate</td>
-  </tr>
-  <tr>
-    <td><a href="https://roots.io/sage/"><img src="https://cdn.roots.io/app/uploads/logo-sage.svg" height="35" alt="Sage"></a></td>
-    <td>WordPress starter theme</td>
-  </tr>
-  <tr>
-    <td><a href="https://roots.io/radicle/"><img src="https://cdn.roots.io/app/uploads/logo-radicle.svg" height="35" alt="Radicle"></a></td>
-    <td>Laravel-powered WordPress starter with complete Roots stack</td>
-  </tr>
-  <tr>
-    <td><a href="https://roots.io/trellis/"><img src="https://cdn.roots.io/app/uploads/logo-trellis.svg" height="35" alt="Trellis"></a></td>
-    <td>WordPress LEMP stack</td>
-  </tr>
-  <tr>
-    <td><a href="https://wp-packages.org/">WP Packages</a></td>
-    <td>Composer repository for WordPress plugins and themes</td>
-  </tr>
-</table>
-</div>
+## Support us
+
+Sponsors and Radicle sales fund our open source work on Acorn, Bedrock, Sage, Trellis, and WP Packages. All GitHub sponsors get access to our [private Discord](https://roots.io/discord/).
+
+**[Become a sponsor](https://github.com/sponsors/roots)** or **[buy Radicle](https://roots.io/radicle/)**
+
+## Sponsors
 
 <div align="center">
-  
-### Support us
-
-Roots is an independent open source org, supported only by developers like you. Your sponsorship funds [WP Packages](https://wp-packages.org/) and the entire Roots ecosystem, and keeps them independent. Support us by purchasing [Radicle](https://roots.io/radicle/) or [sponsoring us on GitHub](https://github.com/sponsors/roots) — sponsors get access to our private Discord.
-
-### Sponsors
 
 <a href="https://carrot.com/"><img src="https://cdn.roots.io/app/uploads/carrot.svg" alt="Carrot" height="85"></a> <a href="https://wordpress.com/"><img src="https://cdn.roots.io/app/uploads/wordpress.svg" alt="WordPress.com" height="85"></a> <a href="https://www.itineris.co.uk/"><img src="https://cdn.roots.io/app/uploads/itineris.svg" alt="Itineris" height="85"></a> <a href="https://kinsta.com/?kaid=OFDHAJIXUDIV"><img src="https://cdn.roots.io/app/uploads/kinsta.svg" alt="Kinsta" height="85"></a> <a href="https://ploi.io/"><img src="https://cdn.roots.io/app/uploads/ploi.svg" alt="Ploi" height="85"></a>
 
